@@ -1,0 +1,416 @@
+{
+  "metrics": {
+    "kuznetsoffandrey/sberquad": {
+      "n": 20,
+      "refusal_rate": 0.0,
+      "recall_at_5": 1.0
+    },
+    "rajpurkar/squad_v2": {
+      "n": 20,
+      "refusal_rate": 0.15,
+      "recall_at_5": null
+    }
+  },
+  "records": [
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 60544,
+      "question": "Где встречаются первые упоминания о строении человеческого тела?",
+      "gold": [
+        "в Древнем Египте"
+      ],
+      "answer": "Первые упоминания о строении человеческого тела встречаются в Древнем Египте и древнекитайской книге Нейцзин, а также в индийской книге Аюрведа.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 36330,
+      "question": "Когда египетский врач Имхотеп впервые описал некоторые органы и их функции?",
+      "gold": [
+        "В XXVII веке до н. э."
+      ],
+      "answer": "В XXVII веке до нашей эры",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 1604,
+      "question": "Как называется корректирующая оптическая система, установленная на телескоп во время первой экспедиции обслуживания в 1993 году для компенсации неточности изготовления главного зеркала?",
+      "gold": [
+        "COSTAR"
+      ],
+      "answer": "COSTAR",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 30350,
+      "question": "Какая теория была отвергнута после смерти Вегенера?",
+      "gold": [
+        "теория дрейфа материков"
+      ],
+      "answer": "Теория дрейфа материков была отвергнута после смерти Альфреда Вегенера и считалась маргинальной наукой. Однако некоторые учёные продолжали её исследования.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 53270,
+      "question": "Чему не уступают по красоте изделия из прессованного янтаря?",
+      "gold": [
+        "изделиям из монолитных камней"
+      ],
+      "answer": "изделиям из монолитных камней",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 75698,
+      "question": "На какие группы классифицируют дифтонги?",
+      "gold": [
+        "оральные и назальные"
+      ],
+      "answer": "Дифтонги классифицируют на две группы: оральные и назальные.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 58298,
+      "question": "Как могут быть квалифицированы восходящие дифтонги со слабым гласным /i/ и /u?",
+      "gold": [
+        "как хиатусы"
+      ],
+      "answer": "Восходящие дифтонги со слабым гласным /i/ и /u/ могут быть квалифицированы как хиатусы. Это происходит, когда восходящий дифтонг может быть интерпретирован как сочетание двух гласных, что возможно в разговорной речи.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 71431,
+      "question": "На что в дальнейшем смогут рассчитывать зарубежные клиенты банка?",
+      "gold": [
+        "на предсказуемость швейцарского правового порядка"
+      ],
+      "answer": "Зарубежные клиенты банка смогут и далее рассчитывать на предсказуемость швейцарского правового порядка.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 16352,
+      "question": "Чем может быть вполне довольно Швейцарское банковское объединение?",
+      "gold": [
+        "деталями соглашения"
+      ],
+      "answer": "Швейцарское банковское объединение (SBVg) может быть вполне довольно деталями соглашения, предотвратить долгий процесс с неочевидным исходом, продолжить процесс выхода из кризиса, и укрепить деловую репутацию Швейцарии как мирового финансового центра, благодаря правовой определенности соглашения в рамках швейцарского права.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 58761,
+      "question": "Что имеет каждый судебный округ?",
+      "gold": [
+        "суд первой инстанции"
+      ],
+      "answer": "Каждый судебный округ (Arrondissement judiciaire, Gerechtelijk arrondissement) имеет суд первой инстанции (Tribunal de première instance, rechtbank van eerste aanleg), состоящий из палаты по гражданским вопросам, палаты по уголовным вопросам и палаты по молодёжным вопросам.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 55742,
+      "question": "Как организована судебная власть ?",
+      "gold": [
+        "в форме пирамиды"
+      ],
+      "answer": "Судебная власть в Бельгии организована в виде пирамиды, где основой гражданской юстиции является мировой суд, а в уголовной — полицейские суды. Верхушкой является Кассационный суд. Судебные округа подразделяются на суды первой инстанции, состоящие из палат по гражданским, уголовным и молодёжным вопросам, а также трудовые и торговые суды. Кроме того, существуют апелляционные суды, состоящие из палат по различным категориям дел. В каждой провинции также функционирует суд присяжных.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 18725,
+      "question": "Что используются и в военных целях, например, в качестве средств наведения и прицеливания?",
+      "gold": [
+        "Лазеры"
+      ],
+      "answer": "Сверхкороткие импульсы лазерного излучения используются в военных целях, например, в качестве средств наведения и прицеливания.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 29930,
+      "question": "Какое излучение позволяет обеспечить точную локализацию, дозированность, абсолютную стерильность и высокую скорость ввода энергии в систему?",
+      "gold": [
+        "Лазерное"
+      ],
+      "answer": "Сверхкороткие импульсы лазерного излучения",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 28808,
+      "question": "Что в гораздо большей степени зависит от того, насколько просто всем членам сообщества договариваться между собой, а также от сознательности пользователей?",
+      "gold": [
+        "эффективность разработки"
+      ],
+      "answer": "Размер сообщества разработчиков и сознательность пользователей",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 42131,
+      "question": "Что в лингвистике речи понимается под речевыми произведениями?",
+      "gold": [
+        "Статический аспект речи — предмет лингвистики текста"
+      ],
+      "answer": "Речевые произведения в лингвистике речи — это результаты процессов говорения и понимания, которые протекают во времени.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 63271,
+      "question": "Сколько лет происходит развитие мозговой массы?",
+      "gold": [
+        "до 20 лет."
+      ],
+      "answer": "Рост мозга продолжается до 20 лет.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 74033,
+      "question": "Какие отделы включает в себя головной мозг?",
+      "gold": [
+        "мозговые желудочки"
+      ],
+      "answer": "Головной мозг состоит из 5 отделов: переднего, промежуточного, среднего, заднего и продолговатого мозга.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 68324,
+      "question": "Какая забастовка имела наиболее драматичные результаты?",
+      "gold": [
+        "Виннипегская всеобщая забастовка"
+      ],
+      "answer": "Виннипегская всеобщая забастовка 1919 года имела наиболее драматичные результаты, включая многочисленные жертвы и одно убитое лицо, а также судебное разбирательство, в результате которого большинство лидеров забастовочного движения были осуждены.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 74635,
+      "question": "Что создает генетическую изменчивость?",
+      "gold": [
+        "Мутации"
+      ],
+      "answer": "Генетическая изменчивость создает случайные мутации, которые могут быть вызваны радиацией, вирусами, транспозонами, мутагенными веществами, ошибками во время репликации ДНК или мейоза. Мутации могут изменять продукт гена или препятствовать его функционированию. Для уменьшения негативного эффекта мутаций в клетках существуют механизмы репарации ДНК. Уровень мутаций оптимизируется для баланса между высоким уровнем вредных мутаций и затратами на поддержание системы репарации. Уровень мутабильности высокий у РНК-вирусов, что может быть преимуществом для избегания защитных ответов иммунной системы.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "kuznetsoffandrey/sberquad",
+      "id": 34141,
+      "question": "Какую длину имеет ДНК в развернутом состоянии?",
+      "gold": [
+        "более 1 мм"
+      ],
+      "answer": "Длина ДНК в развернутом состоянии у бактерий составляет более 1 мм.",
+      "refused": false,
+      "retrieval_hit": true
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad39d53604f3c001a3fe8d1",
+      "question": "Who gave their name to Normandy in the 1000's and 1100's",
+      "gold": [],
+      "answer": "Ролло",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad39d53604f3c001a3fe8d2",
+      "question": "What is France a region of?",
+      "gold": [],
+      "answer": "В загруженных учебных материалах недостаточно данных для ответа на этот вопрос.",
+      "refused": true,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad39d53604f3c001a3fe8d3",
+      "question": "Who did King Charles III swear fealty to?",
+      "gold": [],
+      "answer": "King Charles III of West Francia",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad39d53604f3c001a3fe8d4",
+      "question": "When did the Frankish identity emerge?",
+      "gold": [],
+      "answer": "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3a266604f3c001a3fea27",
+      "question": "What type of major impact did the Norman dynasty have on modern Europe?",
+      "gold": [],
+      "answer": "The Norman dynasty had a major impact on modern Europe through its political, cultural, and military achievements. This included founding the Kingdom of Sicily, the Norman conquest of England, and establishing the Principality of Antioch in the Levant. Their influence also extended to Scotland, Wales, Ireland, and the coasts of North Africa and the Canary Islands.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3a266604f3c001a3fea28",
+      "question": "Who was famed for their Christian spirit?",
+      "gold": [],
+      "answer": "The Norman dynasty",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3a266604f3c001a3fea29",
+      "question": "Who assimilted the Roman language?",
+      "gold": [],
+      "answer": "Норманнскоеdynasty assimilated the Roman language.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3a266604f3c001a3fea2a",
+      "question": "Who ruled the country of Normandy?",
+      "gold": [],
+      "answer": "Династия норманнов правила страной Нормандия.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3a266604f3c001a3fea2b",
+      "question": "What principality did William the conquerer found?",
+      "gold": [],
+      "answer": "William the Conquerer founded the Duchy of Normandy.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ab70604f3c001a3feb89",
+      "question": "What name comes from the English words Normans/Normanz?",
+      "gold": [],
+      "answer": "В загруженных учебных материалах недостаточно данных для ответа на этот вопрос.",
+      "refused": true,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ab70604f3c001a3feb8a",
+      "question": "When was the French version of the word Norman first recorded?",
+      "gold": [],
+      "answer": "В загруженных учебных материалах недостаточно данных для ответа на этот вопрос.",
+      "refused": true,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ad61604f3c001a3fec0d",
+      "question": "when did Nors encampments ivolve into destructive incursions?",
+      "gold": [],
+      "answer": "Норвежские военные банды начали вторгаться в реки Франции в начале 10 века, но к концу этого столетия их вторжения стали более постоянными и заключительными, включая местное население и личные вещи. Дуктией Нормандии, которая начала в 911 году как поместье, стала область между рекой Эпт и побережьем Атлантики, которую предоставил король Карл III Великий Французской Западной Франции в обмен на защиту от дальнейших вторжений викингов. Это место соответствовало северной части современной Верхней Нормандии до реки Сены, но Дуктия впоследствии распространилась на запад за Сеной. Территория была примерно равна древнему провинции Руа и воспроизводила административную структуру Рима в провинции Галльская Луганна II (часть исходной Галльская Луганна).",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ad61604f3c001a3fec0e",
+      "question": "What treaty was established in the 9th century?",
+      "gold": [],
+      "answer": "Трактат между королём Карлом III Великим Французской Западной Франкой и знаменитым викингом Роллом, подписанный в 911 году, установил Дукство Нормандии.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ad61604f3c001a3fec0f",
+      "question": "Who established a treaty with King Charles the third of France?",
+      "gold": [],
+      "answer": "King Charles III of West Francia",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ad61604f3c001a3fec10",
+      "question": "What did the French promises to protect Rollo and his men from?",
+      "gold": [],
+      "answer": "Французы обещали защитить Ролло и его людей от дальнейших военных набегов варягов.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ae14604f3c001a3fec39",
+      "question": "When did Rollo begin to arrive in Normandy?",
+      "gold": [],
+      "answer": "Ролло начал прибывать в Нормандию в 880-х годах.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3ae14604f3c001a3fec3a",
+      "question": "What Viking groups were conquered by Rollo?",
+      "gold": [],
+      "answer": "Viking groups that were conquered by Rollo included Danes, Norwegians, Norse–Gaels, Orkney Vikings, possibly Swedes, and Anglo-Danes from the English Danelaw under Norse control.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3af11604f3c001a3fec63",
+      "question": "What was replace with the Norse religion?",
+      "gold": [],
+      "answer": "Catholicism (Christianity)",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3af11604f3c001a3fec64",
+      "question": "What did maternal Old Norse traditions merge with?",
+      "gold": [],
+      "answer": "Maternal Old Norse traditions merged with the Catholicism (Christianity) and the Gallo-Romance language of the local people.",
+      "refused": false,
+      "retrieval_hit": null
+    },
+    {
+      "dataset": "rajpurkar/squad_v2",
+      "id": "5ad3af11604f3c001a3fec65",
+      "question": "What language replaced the Gallo-Romance language?",
+      "gold": [],
+      "answer": "Галло-римская",
+      "refused": false,
+      "retrieval_hit": null
+    }
+  ]
+}
